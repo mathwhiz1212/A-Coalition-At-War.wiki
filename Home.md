@@ -1,5 +1,5 @@
 # Branches
-There's two main branches for this plugin.
+There's two main branches for this plugin. Most of these features haven't been implemented.
 
 # Quarg
 The Quarg branch includes:
